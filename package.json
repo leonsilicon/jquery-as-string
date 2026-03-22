@@ -1,0 +1,27 @@
+{
+	"name": "jquery-as-string",
+	"type": "module",
+	"version": "0.4.0",
+	"description": "jquery source code exported as a string",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/leonsilicon/jquery-as-string.git"
+	},
+	"keywords": [
+    "jquery",
+    "jquery source"
+	],
+	"exports": {
+		".": {
+      "types": "./jquery.min.json.d.ts",
+      "default": "./jquery.min.json"
+    }
+	},
+  "files": [
+    "jquery.min.json",
+    "jquery.min.json.d.ts"
+  ],
+	"scripts": {
+		"generate": "node ./scripts/generate.js"
+	}
+}
